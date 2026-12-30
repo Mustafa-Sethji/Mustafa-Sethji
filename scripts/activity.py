@@ -9,7 +9,7 @@ from xml.etree import ElementTree
 
 URL = "https://github.com/users/Mustafa-Sethji/contributions"
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
-COLORS = ["#252858", "#6456bd", "#9586ed", "#ea91b9", "#ffdb9d"]
+COLORS = ["#182842", "#295aa7", "#328cf2", "#51ccf0", "#a1fff7"]
 
 
 class Calendar(HTMLParser):
@@ -65,7 +65,7 @@ def stats(days):
     return total, current, longest
 
 
-def label(x, y, value, size=20, fill="#d5d6ff", align="start"):
+def label(x, y, value, size=20, fill="#c5d8f7", align="start"):
     return (f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" '
             f'text-anchor="{align}">{value}</text>')
 
@@ -113,11 +113,11 @@ def render(days, mobile, motion=True):
            '@media (prefers-reduced-motion:no-preference){.snake{display:inline}'
            '.snake use{animation:travel linear infinite}}'
            f'@keyframes travel{{from{{stroke-dashoffset:160}}to{{stroke-dashoffset:-{(len(days)//2 if mobile else len(days))*20+180}}}}}'
-           '</style>', f'<rect width="{w}" height="{h}" fill="#101332"/>']
+           '</style>', f'<rect width="{w}" height="{h}" fill="#080f1f"/>']
     for i, (value, name) in enumerate([(total, "Contributions"), (current, "Current streak"), (longest, "Longest streak")]):
         x = round(w*(2*i+1)/6)
         unit = "" if not i else " day" if value == 1 else " days"
-        svg.append(label(x, 60, f"{value:,}{unit}", 36 if mobile else 42, "#83f9f1", "middle"))
+        svg.append(label(x, 60, f"{value:,}{unit}", 36 if mobile else 42, "#72ecff", "middle"))
         svg.append(label(x, 94, name, 20, align="middle"))
     if mobile:
         split = 26*7 - (days[0][0].weekday()+1) % 7

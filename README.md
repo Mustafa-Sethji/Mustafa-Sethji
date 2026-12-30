@@ -7,35 +7,51 @@
 </picture>
 </p>
 
-I'm **Mustafa Sethji**, an MCA student at **NIT Tiruchirappalli**. I build backend services and ML tools that show their work. In Text2Query, you can inspect the SQL behind a chart. In Complexer, you can step through the recurrence behind a runtime estimate.
+I'm **Mustafa Sethji**, an MCA student at **NIT Tiruchirappalli**. I build backend services and machine learning tools. I like giving people a way to check the results, whether that's reviewing generated SQL or tracing the signals behind a risk score.
 
 I ranked **10th in India in NIMCET 2025**, was selected for **Amazon ML Summer School 2026** and placed **third in the Infotrek coding contest**.
 
 ## Featured projects
 
-<a href="https://github.com/Mustafa-Sethji/Text2Query"><img align="right" width="110" src="assets/text2query.svg" alt="Open the Text2Query repository"></a>
+<a href="https://github.com/Mustafa-Sethji/Text2Query"><img align="right" width="104" src="assets/text2query.svg" alt="Open the Text2Query repository"></a>
 
 ### [Text2Query](https://github.com/Mustafa-Sethji/Text2Query)
 
-Turn a question into read-only SQL for your MySQL database.
+Turn a question into read-only SQL and review it before running it on MySQL.
 
 `Ollama` `SQLGlot` `FastAPI` `MySQL`
 
-<a href="https://github.com/Mustafa-Sethji/EduSearch-ML-Based-Smart-Student"><img align="right" width="110" src="assets/edusearch.svg" alt="Open the EduSearch repository"></a>
+<a href="https://github.com/Mustafa-Sethji/FinSight"><img align="right" width="104" src="assets/finsight.svg" alt="Open the FinSight repository"></a>
+
+### [FinSight](https://github.com/Mustafa-Sethji/FinSight)
+
+Trace how shared devices affect risk scores for simulated payments.
+
+`Starlette` `scikit-learn` `SQLite` `Ollama`
+
+<a href="https://github.com/Mustafa-Sethji/EduSearch-ML-Based-Smart-Student"><img align="right" width="104" src="assets/edusearch.svg" alt="Open the EduSearch repository"></a>
 
 ### [EduSearch](https://github.com/Mustafa-Sethji/EduSearch-ML-Based-Smart-Student)
 
-Find textbook passages with TF-IDF, SVD and nearest-neighbor search.
+Find relevant passages in PDF textbooks with TF-IDF, SVD and nearest-neighbor search.
 
 `Python` `scikit-learn` `FastAPI` `React`
 
-<a href="https://github.com/Mustafa-Sethji/Complexer"><img align="right" width="110" src="assets/complexer.svg" alt="Open the Complexer repository"></a>
+<a href="https://github.com/Mustafa-Sethji/Complexer"><img align="right" width="104" src="assets/complexer.svg" alt="Open the Complexer repository"></a>
 
 ### [Complexer](https://github.com/Mustafa-Sethji/Complexer)
 
-Estimate time and space complexity for C++ and pseudocode.
+Trace time and space complexity estimates for C++ and pseudocode with a rule-based solver.
 
 `Tree-sitter` `Node.js` `Express` `React`
+
+<a href="https://github.com/Mustafa-Sethji/Expressify"><img align="right" width="104" src="assets/expressify.svg" alt="Open the Expressify repository"></a>
+
+### [Expressify](https://github.com/Mustafa-Sethji/Expressify)
+
+Share photos, chat in real time and ask an AI assistant questions in the same inbox.
+
+`Node.js` `Express` `MongoDB` `WebSockets`
 
 ## Technology stack
 
@@ -43,9 +59,9 @@ Estimate time and space complexity for C++ and pseudocode.
 
 <img src="assets/icons/react.svg" width="20" height="20" alt=""> **Frontend**　React, Vite
 
-<img src="assets/icons/fastapi.svg" width="20" height="20" alt=""> **Backend**　Node.js, Express, FastAPI
+<img src="assets/icons/fastapi.svg" width="20" height="20" alt=""> **Backend**　Node.js, Express, FastAPI, Starlette, WebSockets
 
-<img src="assets/icons/mysql.svg" width="20" height="20" alt=""> **Databases**　MySQL
+<img src="assets/icons/mysql.svg" width="20" height="20" alt=""> **Databases**　MySQL, SQLite, MongoDB
 
 <img src="assets/icons/scikitlearn.svg" width="20" height="20" alt=""> **Machine learning**　scikit-learn, Sentence Transformers, Ollama
 
