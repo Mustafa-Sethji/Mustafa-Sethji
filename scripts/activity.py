@@ -9,7 +9,7 @@ from xml.etree import ElementTree
 
 URL = "https://github.com/users/Mustafa-Sethji/contributions"
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
-COLORS = ["#222e54", "#6550b9", "#788dff", "#30bedf", "#64fff1"]
+COLORS = ["#252858", "#6456bd", "#9586ed", "#ea91b9", "#ffdb9d"]
 
 
 class Calendar(HTMLParser):
@@ -65,7 +65,7 @@ def stats(days):
     return total, current, longest
 
 
-def label(x, y, value, size=20, fill="#c3d4f5", align="start"):
+def label(x, y, value, size=20, fill="#d5d6ff", align="start"):
     return (f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" '
             f'text-anchor="{align}">{value}</text>')
 
@@ -83,7 +83,7 @@ def grid(days, left, top, motion):
         if starts_month and week - last_label >= 3 and len(days) + offset - index > 12:
             parts.append(label(x, top - 14, day.strftime("%b"), 19))
             last_label = week
-        parts.append(f'<rect x="{x}" y="{y}" width="16" height="16" rx="4" fill="{COLORS[level]}">'
+        parts.append(f'<rect x="{x}" y="{y}" width="16" height="16" rx="1" fill="{COLORS[level]}">'
                      f'<title>{day} · {count}</title></rect>')
         route.append((week, -row if week % 2 else row, x+8, y+8))
     if not motion:
@@ -109,16 +109,16 @@ def render(days, mobile, motion=True):
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
            f'viewBox="0 0 {w} {h}" role="img" aria-label="{desc}">',
            f'<title>{desc}</title>',
-           '<style>text{font-family:Arial,Helvetica,sans-serif}'
+           '<style>text{font-family:Menlo,Consolas,monospace}'
            '@media (prefers-reduced-motion:no-preference){.snake{display:inline}'
            '.snake use{animation:travel linear infinite}}'
            f'@keyframes travel{{from{{stroke-dashoffset:160}}to{{stroke-dashoffset:-{(len(days)//2 if mobile else len(days))*20+180}}}}}'
-           '</style>', f'<rect width="{w}" height="{h}" rx="20" fill="#0c122c"/>']
+           '</style>', f'<rect width="{w}" height="{h}" fill="#101332"/>']
     for i, (value, name) in enumerate([(total, "Contributions"), (current, "Current streak"), (longest, "Longest streak")]):
         x = round(w*(2*i+1)/6)
         unit = "" if not i else " day" if value == 1 else " days"
-        svg.append(label(x, 60, f"{value:,}{unit}", 36 if mobile else 42, "#fafaff", "middle"))
-        svg.append(label(x, 94, name, 22, align="middle"))
+        svg.append(label(x, 60, f"{value:,}{unit}", 36 if mobile else 42, "#83f9f1", "middle"))
+        svg.append(label(x, 94, name, 20, align="middle"))
     if mobile:
         split = 26*7 - (days[0][0].weekday()+1) % 7
         svg += grid(days[:split], 38, 168, motion)
@@ -127,9 +127,9 @@ def render(days, mobile, motion=True):
         cols = (len(days)+(days[0][0].weekday()+1) % 7+6)//7
         svg += grid(days, (w-cols*20)//2+2, 166, motion)
     span = f"{days[0][0]:%d %b %Y} – {days[-1][0]:%d %b %Y}"
-    svg += [label(32, h-32, span, 21), label(w-246, h-32, "Less")]
+    svg += [label(32, h-32, span, 18), label(w-246, h-32, "Less")]
     for i, color in enumerate(COLORS):
-        svg.append(f'<rect x="{w-192+21*i}" y="{h-47}" width="16" height="16" rx="4" fill="{color}"/>')
+        svg.append(f'<rect x="{w-192+21*i}" y="{h-47}" width="16" height="16" rx="1" fill="{color}"/>')
     svg += [label(w-77, h-32, "More"), "</svg>"]
     return "\n".join(svg)+"\n"
 

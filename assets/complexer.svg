@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="144" viewBox="0 0 44 36" role="img" aria-label="Complexer"><title>Complexer</title>
+<defs>
+<linearGradient id="twilight" x2="0" y2="1"><stop stop-color="#151852"/><stop offset=".48" stop-color="#564bb3"/><stop offset=".82" stop-color="#de73aa"/><stop offset="1" stop-color="#ffbb88"/></linearGradient>
+<linearGradient id="wall"><stop stop-color="#0b0e28"/><stop offset=".68" stop-color="#151942"/><stop offset="1" stop-color="#313077"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#0a1738"/><stop offset="1" stop-color="#154867"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffb98d" stop-opacity=".56"/><stop offset="1" stop-color="#ff9a70" stop-opacity="0"/></radialGradient>
+</defs>
+<g shape-rendering="crispEdges">
+<path d="M12 4h1v2h2v1h-2v2h-1v-2h-2v-1h2z" fill="#4ccecc"/>
+<path d="M36 28h1v2h2v1h-2v2h-1v-2h-2v-1h2z" fill="#4ccecc"/>
+<path d="M37 3h1v2h2v1h-2v2h-1v-2h-2v-1h2z" fill="#4ccecc"/>
+<path d="M6 21h1v2h2v1h-2v2h-1v-2h-2v-1h2z" fill="#4ccecc"/>
+<path fill="#907acf" d="M10 29h1v1H10z"/>
+<path fill="#907acf" d="M17 33h1v1H17z"/>
+<path fill="#907acf" d="M40 19h1v1H40z"/>
+<path fill="#907acf" d="M30 3h1v1H30z"/>
+<path fill="#907acf" d="M4 14h1v1H4z"/>
+<path fill="#907acf" d="M10 10h1v1H10z"/>
+<path fill="#907acf" d="M33 7h1v1H33z"/>
+<path fill="#907acf" d="M39 27h1v1H39z"/>
+<path fill="#56529d" d="M11 31h22v1H11z"/>
+<path fill="#080c26" d="M21 9h4v5H21z"/>
+<path fill="#080c26" d="M12 12h22v4H12z"/>
+<path fill="#080c26" d="M12 12h4v7H12z"/>
+<path fill="#080c26" d="M30 12h4v7H30z"/>
+<path fill="#080c26" d="M12 19h4v5H12z"/>
+<path fill="#080c26" d="M7 22h14v4H7z"/>
+<path fill="#080c26" d="M7 22h4v7H7z"/>
+<path fill="#080c26" d="M17 22h4v7H17z"/>
+<path fill="#080c26" d="M30 19h4v5H30z"/>
+<path fill="#080c26" d="M25 22h14v4H25z"/>
+<path fill="#080c26" d="M25 22h4v7H25z"/>
+<path fill="#080c26" d="M35 22h4v7H35z"/>
+<path fill="#8e8dc9" d="M22 9h2v5H22z"/>
+<path fill="#8e8dc9" d="M13 12h20v2H13z"/>
+<path fill="#8e8dc9" d="M13 12h2v7H13z"/>
+<path fill="#8e8dc9" d="M31 12h2v7H31z"/>
+<path fill="#8e8dc9" d="M13 19h2v5H13z"/>
+<path fill="#8e8dc9" d="M8 22h12v2H8z"/>
+<path fill="#8e8dc9" d="M8 22h2v7H8z"/>
+<path fill="#8e8dc9" d="M18 22h2v7H18z"/>
+<path fill="#8e8dc9" d="M31 19h2v5H31z"/>
+<path fill="#8e8dc9" d="M26 22h12v2H26z"/>
+<path fill="#8e8dc9" d="M26 22h2v7H26z"/>
+<path fill="#8e8dc9" d="M36 22h2v7H36z"/>
+<g transform="translate(23 7) scale(1)">
+<path d="M-3 -4h6v1h1v6H3v1h-6V3h-1v-6h1z" fill="#080c26"/>
+<path fill="#d16b59" d="M-3 -3h6v6H-3z"/>
+<path fill="#ffb474" d="M-3 -3h5v4H-3z"/>
+<path fill="#fff2d9" d="M-2 -2h2v1H-2z"/>
+</g>
+<g transform="translate(14 17) scale(1)">
+<path d="M-3 -4h6v1h1v6H3v1h-6V3h-1v-6h1z" fill="#080c26"/>
+<path fill="#835dbc" d="M-3 -3h6v6H-3z"/>
+<path fill="#aca7ff" d="M-3 -3h5v4H-3z"/>
+<path fill="#fff2d9" d="M-2 -2h2v1H-2z"/>
+</g>
+<g transform="translate(32 17) scale(1)">
+<path d="M-3 -4h6v1h1v6H3v1h-6V3h-1v-6h1z" fill="#080c26"/>
+<path fill="#835dbc" d="M-3 -3h6v6H-3z"/>
+<path fill="#aca7ff" d="M-3 -3h5v4H-3z"/>
+<path fill="#fff2d9" d="M-2 -2h2v1H-2z"/>
+</g>
+<g transform="translate(9 27) scale(1)">
+<path d="M-3 -4h6v1h1v6H3v1h-6V3h-1v-6h1z" fill="#080c26"/>
+<path fill="#328ca3" d="M-3 -3h6v6H-3z"/>
+<path fill="#83f9f1" d="M-3 -3h5v4H-3z"/>
+<path fill="#fff2d9" d="M-2 -2h2v1H-2z"/>
+</g>
+<g transform="translate(19 27) scale(1)">
+<path d="M-3 -4h6v1h1v6H3v1h-6V3h-1v-6h1z" fill="#080c26"/>
+<path fill="#328ca3" d="M-3 -3h6v6H-3z"/>
+<path fill="#83f9f1" d="M-3 -3h5v4H-3z"/>
+<path fill="#fff2d9" d="M-2 -2h2v1H-2z"/>
+</g>
+<g transform="translate(27 27) scale(1)">
+<path d="M-3 -4h6v1h1v6H3v1h-6V3h-1v-6h1z" fill="#080c26"/>
+<path fill="#328ca3" d="M-3 -3h6v6H-3z"/>
+<path fill="#83f9f1" d="M-3 -3h5v4H-3z"/>
+<path fill="#fff2d9" d="M-2 -2h2v1H-2z"/>
+</g>
+<g transform="translate(37 27) scale(1)">
+<path d="M-3 -4h6v1h1v6H3v1h-6V3h-1v-6h1z" fill="#080c26"/>
+<path fill="#328ca3" d="M-3 -3h6v6H-3z"/>
+<path fill="#83f9f1" d="M-3 -3h5v4H-3z"/>
+<path fill="#fff2d9" d="M-2 -2h2v1H-2z"/>
+</g></g></svg>

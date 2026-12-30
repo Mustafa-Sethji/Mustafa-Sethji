@@ -1,33 +1,39 @@
+<p>
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/header-mobile-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still.svg">
   <source media="(max-width: 640px)" srcset="assets/header-mobile.svg">
   <img src="assets/header.svg" width="100%" alt="Hello World! I'm Mustafa Sethji. AI Engineer | Software Developer | Backend &amp; ML Systems">
 </picture>
+</p>
 
-## About me
-
-I'm **Mustafa Sethji**, an MCA student at **NIT Tiruchirappalli**. I build backend services and machine learning tools that help people search textbooks, query databases and understand code. I want people to see how each tool gets its answer, whether that means inspecting generated SQL or stepping through a recurrence.
+I'm **Mustafa Sethji**, an MCA student at **NIT Tiruchirappalli**. I build backend services and ML tools that show their work. In Text2Query, you can inspect the SQL behind a chart. In Complexer, you can step through the recurrence behind a runtime estimate.
 
 I ranked **10th in India in NIMCET 2025**, was selected for **Amazon ML Summer School 2026** and placed **third in the Infotrek coding contest**.
 
 ## Featured projects
 
+<a href="https://github.com/Mustafa-Sethji/Text2Query"><img align="right" width="110" src="assets/text2query.svg" alt="Open the Text2Query repository"></a>
+
 ### [Text2Query](https://github.com/Mustafa-Sethji/Text2Query)
 
-Turn plain English into read-only SQL for sample datasets or your own MySQL database.
+Turn a question into read-only SQL for your MySQL database.
 
 `Ollama` `SQLGlot` `FastAPI` `MySQL`
 
+<a href="https://github.com/Mustafa-Sethji/EduSearch-ML-Based-Smart-Student"><img align="right" width="110" src="assets/edusearch.svg" alt="Open the EduSearch repository"></a>
+
 ### [EduSearch](https://github.com/Mustafa-Sethji/EduSearch-ML-Based-Smart-Student)
 
-Search PDF textbooks using TF-IDF, truncated SVD and nearest neighbors.
+Find textbook passages with TF-IDF, SVD and nearest-neighbor search.
 
 `Python` `scikit-learn` `FastAPI` `React`
 
+<a href="https://github.com/Mustafa-Sethji/Complexer"><img align="right" width="110" src="assets/complexer.svg" alt="Open the Complexer repository"></a>
+
 ### [Complexer](https://github.com/Mustafa-Sethji/Complexer)
 
-Estimate time and space complexity for C++ and pseudocode with a rule-based recurrence solver.
+Estimate time and space complexity for C++ and pseudocode.
 
 `Tree-sitter` `Node.js` `Express` `React`
 
